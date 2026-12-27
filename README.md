@@ -153,7 +153,7 @@ What the plugin does instead: it reads quest state through RuneLite's own `Quest
 ```bash
 ./gradlew test
 ```
-44 tests run on mock account data with a scripted HTTP client (no network, no extra dependencies). They cover:
+74 tests run on mock account data with a scripted HTTP client (no network, no extra dependencies). They cover:
 - **Missing context:** logged out, not loaded, read error, and categories you switched off. Unavailable data is never presented as zero, and switched-off data never leaks into the prompt.
 - **Unavailable search:** wiki down or timing out. The answer still arrives, with a warning and "unverified" wording.
 - **Network errors:** timeout, DNS failure, HTTP 401/400/404/429/5xx. Each is classified and marked retryable or not, and error messages never contain the API key.
